@@ -1,0 +1,27 @@
+# R environment files
+.RData
+.Rhistory
+.Rproj.user/
+*.Rproj
+
+# Large data objects and matrices
+*.rds
+*.Rdata
+*.csv
+*.tsv
+*.gz
+*.tar
+*.zip
+
+# Output graphics and reports
+*.pdf
+*.png
+*.svg
+*.html
+*.docx
+
+# System and editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
